@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>贴屏</string>
+<key>CFBundleDisplayName</key><string>贴屏</string>
+<key>CFBundleIdentifier</key><string>app.nightelf.Pinboard</string>
+<key>CFBundleExecutable</key><string>Pinboard</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Pinboard.icns</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSAppleEventsUsageDescription</key><string>仅在你开启同步后，将所选卡片存入 Apple 备忘录，并双向同步文字。</string>
+<key>NSPicturesFolderUsageDescription</key><string>截图和卡片只会保存在本机图片目录的 Pinboard 文件夹中。</string>
+<key>NSScreenCaptureUsageDescription</key><string>把选定区域或窗口截取为浮动卡片。在本机识别文字。</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+<key>CFBundleDocumentTypes</key><array>
+<dict><key>CFBundleTypeName</key><string>图片与文字卡片</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>public.image</string><string>public.plain-text</string><string>public.rtf</string></array></dict>
+</array>
+</dict></plist>
